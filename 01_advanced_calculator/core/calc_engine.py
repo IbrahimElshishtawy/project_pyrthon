@@ -17,12 +17,13 @@ class CalculatorEngine:
 
     def backspace(self):
         self.expression = self.expression[:-1]
-
+  
     def append(self, text):
         if self.expression == "0" and text not in ".+-*/":
             self.expression = text
         else:
             self.expression += text
+
 
     def negate(self):
         if not self.expression:

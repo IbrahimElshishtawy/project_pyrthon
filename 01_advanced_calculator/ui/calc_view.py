@@ -40,8 +40,7 @@ class CalculatorView(tk.Frame):
             bg=THEME["display_bg"],
             fg=THEME["display_sub"],
             anchor="e"
-        )
-        self.sub_label.pack(fill=tk.X)
+        ).pack(fill=tk.X)
 
         self.main_var = tk.StringVar(value="0")
         self.main_label = tk.Label(
